@@ -1,0 +1,13 @@
+{
+ "basemodui": {
+  "PORTAL2_MainMenu_Community": "غرف الاختبار المجتمعية",
+  "PORTAL2_MainMenu_CoOp": "اللعب التعاوني",
+  "PORTAL2_MainMenu_Solo": "اللعب الفردي",
+  "PORTAL2_MainMenu_StatsAndAchievements": "الإنجازات",
+  "PORTAL2_MainMenu_Options": "الخيارات",
+  "PORTAL2_MainMenu_Quit": "خروج",
+  "PORTAL2_MainMenu_Econ": "تحسين الروبوتات",
+  "PORTAL2_ContinueGame": "متابعة اللعبة",
+  "PORTAL2_NewGame": "لعبة جديدة"
+ }
+}
